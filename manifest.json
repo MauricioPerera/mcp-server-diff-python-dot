@@ -1,0 +1,98 @@
+{
+  "adapter": "python",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "args": [],
+  "compiler": "go1.26.4",
+  "dependencies": {
+    "amd64": {
+      "PyJWT": "2.15.1",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "attrs": "26.1.0",
+      "certifi": "2026.11.20",
+      "cffi": "2.1.1",
+      "click": "8.5.1",
+      "cryptography": "51.0.1",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.29.0",
+      "httpx-sse": "0.4.3",
+      "idna": "3.22",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "mcp": "1.30.0",
+      "mcp-server-diff-python": "0.1.2",
+      "pycparser": "3.12",
+      "pydantic": "2.14.4",
+      "pydantic-settings": "2.16.4",
+      "pydantic_core": "2.50.5",
+      "python-dotenv": "1.2.4",
+      "python-multipart": "0.0.34",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1",
+      "sse-starlette": "4.0.1",
+      "starlette": "1.10.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "uvicorn": "0.57.0"
+    },
+    "arm64": {
+      "PyJWT": "2.15.1",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "attrs": "26.1.0",
+      "certifi": "2026.11.20",
+      "cffi": "2.1.1",
+      "click": "8.5.1",
+      "cryptography": "51.0.1",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.29.0",
+      "httpx-sse": "0.4.3",
+      "idna": "3.22",
+      "jsonschema": "4.26.0",
+      "jsonschema-specifications": "2025.9.1",
+      "mcp": "1.30.0",
+      "mcp-server-diff-python": "0.1.2",
+      "pycparser": "3.12",
+      "pydantic": "2.14.4",
+      "pydantic-settings": "2.16.4",
+      "pydantic_core": "2.50.5",
+      "python-dotenv": "1.2.4",
+      "python-multipart": "0.0.34",
+      "referencing": "0.37.0",
+      "rpds-py": "2026.9.1",
+      "sse-starlette": "4.0.1",
+      "starlette": "1.10.0",
+      "typing-inspection": "0.4.5",
+      "typing_extensions": "4.16.0",
+      "uvicorn": "0.57.0"
+    }
+  },
+  "entry": "mcp-server-diff-python",
+  "generator": "mcp-pack/0.3.0",
+  "modules": {},
+  "resolution": {
+    "attempts": 2,
+    "changes": [
+      {
+        "constraint": ">=1.2.0,<2",
+        "evidence": "uv.lock major",
+        "failed": "2.3.0",
+        "package": "mcp"
+      }
+    ]
+  },
+  "revision": "b0fd229adaf164971db2905920b8fbc37e04b26b",
+  "runtimeSources": {
+    "amd64": "https://github.com/astral-sh/python-build-standalone/releases/download/20260602/cpython-3.12.13%2B20260602-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+    "arm64": "https://github.com/astral-sh/python-build-standalone/releases/download/20260602/cpython-3.12.13%2B20260602-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+  },
+  "runtimeVersion": "3.12.13",
+  "script": "entry.py",
+  "source": "https://github.com/tatn/mcp-server-diff-python",
+  "transport": "stdio"
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "description": "Get the difference between two text articles in Unified diff format. Use this when you want to extract the difference between texts.",
+    "inputSchema": {
+      "properties": {
+        "string_a": {
+          "type": "string"
+        },
+        "string_b": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "string_a",
+        "string_b"
+      ],
+      "type": "object"
+    },
+    "name": "get-unified-diff"
+  }
+]
