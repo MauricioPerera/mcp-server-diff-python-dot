@@ -29,7 +29,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: MauricioPerera/mcp-pack
-          ref: '7bffd9871c8be084284e6917337e539d4b9bc5f9'
+          ref: '9a1130c82d035ee18c1156bf895541f3824d10ef'
           path: pack
           persist-credentials: false
       - id: resolve
@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: MauricioPerera/mcp-pack
-          ref: '7bffd9871c8be084284e6917337e539d4b9bc5f9'
+          ref: '9a1130c82d035ee18c1156bf895541f3824d10ef'
           persist-credentials: false
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
         with:
@@ -88,10 +88,10 @@ jobs:
 
   validate:
     needs: [check, build]
-    uses: MauricioPerera/mcp-pack/.github/workflows/native.yml@7bffd9871c8be084284e6917337e539d4b9bc5f9
+    uses: MauricioPerera/mcp-pack/.github/workflows/native.yml@9a1130c82d035ee18c1156bf895541f3824d10ef
     with:
       artifact_id: ${{ needs.build.outputs.artifact_id }}
-      pack_sha: '7bffd9871c8be084284e6917337e539d4b9bc5f9'
+      pack_sha: '9a1130c82d035ee18c1156bf895541f3824d10ef'
       source: 'https://github.com/tatn/mcp-server-diff-python'
       revision: ${{ needs.check.outputs.revision }}
       subdir: ''
@@ -110,7 +110,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: MauricioPerera/mcp-pack
-          ref: '7bffd9871c8be084284e6917337e539d4b9bc5f9'
+          ref: '9a1130c82d035ee18c1156bf895541f3824d10ef'
           persist-credentials: false
           path: pack
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
